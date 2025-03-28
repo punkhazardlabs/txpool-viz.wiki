@@ -2,7 +2,7 @@
 
 **GitHub Repository**: [txpool-viz](https://github.com/punkhazardlabs/txpool-viz)
 
-## **Development Approach**
+## **Approach**
 
 The project consists of two main components:
 
@@ -40,9 +40,9 @@ A Kurtosis package will be used to automate the deployment of all required servi
 
 * ⏳ **Persistent Storage (PostgreSQL)** \- Pending. Will enable long-term data storage and retrieval.
 
-* 🔄 **Expose REST API for Frontend** \- In Progress. Required for the UI to fetch and display transaction data.
+* ✅ **Expose REST API for Frontend** \- In Progress. Required for the UI to fetch and display transaction data.
 
-* 🚧 **Dockerization** \- Not started. Will containerize the backend service for easy deployment.
+* ⏳ **Dockerization** \- Pending. Will containerize the backend service for easy deployment.
 
 ### **Frontend (UI)**
 
@@ -58,15 +58,19 @@ A Kurtosis package will be used to automate the deployment of all required servi
 
 * 🚧 **Pull Backend and Frontend, Connect Services, Provide Visualizer URL** \- Not started. Will set up the complete deployment pipeline.
 
+## 
+
+## 
+
+## 
+
 ## **Next Steps**
 
 ### **Backend Priorities**
 
 1. Complete **PostgreSQL integration** for persistent transaction storage.
 
-2. Finalize **REST API endpoints** and ensure proper documentation.
-
-3. Dockerize the backend service and push the image to a registry.
+2. Dockerize the backend service and push the image to a registry.
 
 ### **Frontend Priorities**
 
@@ -83,4 +87,46 @@ A Kurtosis package will be used to automate the deployment of all required servi
 2. Define **configuration options** for users via YAML input.
 
 3. Test end-to-end deployment with all components.
+
+---
+
+**FOCIL Team Specs**
+
+1. **Tracks Pending Transactions**
+
+   * Shows **how long transactions have been pending** in the mempool.
+
+   * Displays transaction **priority fees** and other characteristics that influence inclusion.
+
+2. **Analyzes Client-Specific Inclusion Rules**
+
+   * Checks if transactions are included based on **rules set by the client**.
+
+   * Verifies whether nodes **running specific clients** follow those rules when signing transactions into blocks.
+
+3. **Visualizes Inclusion Lists**
+
+   * Displays all transactions **per slot** that were supposed to be included.
+
+   * Captures transaction **characteristics** in the inclusion list.
+
+4. **Compares Expected vs. Actual Inclusion**
+
+   * Compare **what was in the inclusion list** vs. **what actually made it into the final payload**.
+
+### **Possible Use Cases:**
+
+* **Detect client-specific biases** in transaction selection.
+
+* **Analyze fairness in transaction inclusion** (e.g., MEV-related behaviors).
+
+* **Debugging and optimization** for Ethereum clients.
+
+---
+
+**REFERENCES**
+
+[**Ethereum Improvement ProposalsEIP-7805: Fork-choice enforced Inclusion Lists (FOCIL)**](https://eips.ethereum.org/EIPS/eip-7805)**​**
+
+[**Beacon Chain FOCIL changes**](https://github.com/ethereum/consensus-specs/blob/e678deb772fe83edd1ea54cb6d2c1e4b1e45cec6/specs/_features/eip7805/beacon-chain.md)
 
