@@ -2,9 +2,14 @@
 
 **GitHub Repository**: [txpool-viz](https://github.com/punkhazardlabs/txpool-viz)
 
-## **Approach**
+- [Approach](#project-approach)
+- [Kurtosis Deployment](#kurtosis-setup)
+- [Final Deliverables](#final-deliverables)
+- [Potential Uses](#potential-uses)
 
-The project consists of two main components:
+## **[Approach](#project-approach)**
+
+The project will produce a dockerized container for kurtosis which will have the following components build into it
 
 1. **Backend (Go-based service)**: Responsible for transaction polling, caching, and persistent storage. It exposes REST APIs for the frontend to consume.
 
@@ -12,7 +17,7 @@ The project consists of two main components:
 
 Both components will be built and deployed as **Docker images** and orchestrated using **Kurtosis**, which will handle dependency management and deployment.
 
-### **Deployment with Kurtosis**
+### **[Deployment with Kurtosis](#kurtosis-setup)**
 
 A Kurtosis package will be used to automate the deployment of all required services. The package will:
 
@@ -20,17 +25,13 @@ A Kurtosis package will be used to automate the deployment of all required servi
 
 * Pull and configure **PostgreSQL** (for persistent storage).
 
-* Pull and run **txpool-viz (backend)**, exposing its API.
-
-* Pull and run **txpool-viz-ui (frontend)**, connecting it to the backend API.
-
-* Serve the UI and expose the frontend URL for easy access.
+* Serve the UI by pull and running **txpool-viz**, then exposing its frontend API.
 
 * Allow users to provide their **own YAML configuration** when running the Kurtosis package, enabling flexible deployments.
 
 ## 
 
-## **Progress Breakdown**
+## **[Deliverables](#deliverables)**
 
 ### **Backend (Go Service)**
 
@@ -44,25 +45,24 @@ A Kurtosis package will be used to automate the deployment of all required servi
 
 * ⏳ **Dockerization** \- Pending. Will containerize the backend service for easy deployment.
 
+
 ### **Frontend (UI)**
 
 * 🚧 **Build UI** \- Not started. Will provide visual representation of transaction data.
 
 * 🚧 **Integrate API** \- Not started. UI will fetch data from the backend API.
 
+
+### **txpool-viz containerization
 * 🚧 **Dockerization** \- Not started. Will containerize the frontend for easy deployment.
+
 
 ### **Kurtosis Package**
 
 * 🚧 **Pull Image Dependencies** \- Not started. Will include Redis and PostgreSQL setup.
 
-* 🚧 **Pull Backend and Frontend, Connect Services, Provide Visualizer URL** \- Not started. Will set up the complete deployment pipeline.
+* 🚧 **Pull txpool-viz image, connect Services, provide Visualizer URL** \- Not started. Will set up the complete deployment pipeline.
 
-## 
-
-## 
-
-## 
 
 ## **Next Steps**
 
@@ -70,7 +70,7 @@ A Kurtosis package will be used to automate the deployment of all required servi
 
 1. Complete **PostgreSQL integration** for persistent transaction storage.
 
-2. Dockerize the backend service and push the image to a registry.
+2. Complete cache layer indexing and metadata set ups for quick cache retrieval
 
 ### **Frontend Priorities**
 
@@ -78,19 +78,22 @@ A Kurtosis package will be used to automate the deployment of all required servi
 
 2. Integrate the API to fetch live transaction updates.
 
-3. Dockerize the frontend service and push the image to a registry.
 
 ### **Kurtosis Deployment**
+1. Dockerize the txpool-viz package
 
-1. Write the **Kurtosis star file** to manage service orchestration.
+2. Write the **Kurtosis star file** to manage service orchestration.
 
-2. Define **configuration options** for users via YAML input.
+3. Define **configuration options** for users via YAML input.
 
-3. Test end-to-end deployment with all components.
+4. Test end-to-end deployment with all components.
 
----
+
+## [Potential Uses](#potential-uses)
 
 **FOCIL Team Specs**
+
+Update: [FOCIL](https://meetfocil.eth.limo/) is currently at the local devnet stage. This tool will most likely set up the base logic needed to be able to analyze FOCIL features later 
 
 1. **Tracks Pending Transactions**
 
@@ -113,6 +116,7 @@ A Kurtosis package will be used to automate the deployment of all required servi
 4. **Compares Expected vs. Actual Inclusion**
 
    * Compare **what was in the inclusion list** vs. **what actually made it into the final payload**.
+
 
 ### **Possible Use Cases:**
 
