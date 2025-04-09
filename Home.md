@@ -53,7 +53,7 @@ A Kurtosis package will be used to automate the deployment of all required servi
 * 🚧 **Integrate API** \- Not started. UI will fetch data from the backend API.
 
 
-### **txpool-viz containerization
+### **txpool-viz containerization**
 * 🚧 **Dockerization** \- Not started. Will containerize the frontend for easy deployment.
 
 
@@ -62,6 +62,18 @@ A Kurtosis package will be used to automate the deployment of all required servi
 * 🚧 **Pull Image Dependencies** \- Not started. Will include Redis and PostgreSQL setup.
 
 * 🚧 **Pull txpool-viz image, connect Services, provide Visualizer URL** \- Not started. Will set up the complete deployment pipeline.
+
+
+## **Analytical Capabilities Across Execution Clients**
+
+This tool will analyze transaction behavior across different Ethereum clients, focusing on the following key dimensions:
+
+- **Transaction Size** – Compare serialized size across clients  
+- **Transaction Type** – Distinguish between legacy, EIP-1559, and access list types  
+- **Gas Parameters** – Analyze gas limits, intrinsic gas, and fee configurations  
+- **Nonce Ordering** – Track how each client handles out-of-order or conflicting nonces  
+- **Signature Validity** – Validate signatures against canonical standards (e.g., EIP-2 compliance)  
+- **Address Patterns** – Detect behavioral patterns based on sender/receiver addresses
 
 
 ## **Next Steps**
