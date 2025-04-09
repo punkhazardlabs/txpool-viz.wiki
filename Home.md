@@ -4,6 +4,7 @@
 
 - [Approach](#project-approach)
 - [Kurtosis Deployment](#kurtosis-setup)
+- [Analytical capabilities](#analytics)
 - [Final Deliverables](#final-deliverables)
 - [Potential Uses](#potential-uses)
 
@@ -64,7 +65,7 @@ A Kurtosis package will be used to automate the deployment of all required servi
 * 🚧 **Pull txpool-viz image, connect Services, provide Visualizer URL** \- Not started. Will set up the complete deployment pipeline.
 
 
-## **Analytical Capabilities Across Execution Clients**
+## [**Analytical Capabilities Across Execution Clients**](#analytics)
 
 This tool will analyze transaction behavior across different Ethereum clients, focusing on the following key dimensions:
 
