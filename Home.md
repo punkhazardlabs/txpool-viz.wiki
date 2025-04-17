@@ -2,35 +2,22 @@
 
 **GitHub Repository**: [txpool-viz](https://github.com/punkhazardlabs/txpool-viz)
 
-- [Approach](#project-approach)
-- [Kurtosis Deployment](#kurtosis-setup)
-- [Analytical capabilities](#analytics)
-- [Final Deliverables](#final-deliverables)
+- [Approach](#approach)
+- [Deliverables](#deliverables)
+- [Deploy](#deploy)
+- [Analytical Capabilities Across Execution Clients](#analytics)
 - [Potential Uses](#potential-uses)
 
-## **[Approach](#project-approach)**
+## **[Approach](#approach)**
 
-The project will produce a dockerized container for kurtosis which will have the following components build into it
+The project will produce a dockerized container for kurtosis which will have the following components built in
 
 1. **Backend (Go-based service)**: Responsible for transaction polling, caching, and persistent storage. It exposes REST APIs for the frontend to consume.
 
 2. **Frontend (UI for transaction visualization)**: A web-based interface that connects to the backend API for real-time transaction insights.
 
-Both components will be built and deployed as **Docker images** and orchestrated using **Kurtosis**, which will handle dependency management and deployment.
+Both components will be built and deployed as a single docker image and orchestrated using **Kurtosis**, which will handle dependency management and deployment.
 
-### **[Deployment with Kurtosis](#kurtosis-setup)**
-
-A Kurtosis package will be used to automate the deployment of all required services. The package will:
-
-* Pull and configure **Redis** (for caching).
-
-* Pull and configure **PostgreSQL** (for persistent storage).
-
-* Serve the UI by pull and running **txpool-viz**, then exposing its frontend API.
-
-* Allow users to provide their **own YAML configuration** when running the Kurtosis package, enabling flexible deployments.
-
-## 
 
 ## **[Deliverables](#deliverables)**
 
@@ -54,11 +41,11 @@ A Kurtosis package will be used to automate the deployment of all required servi
 * 🚧 **Integrate API** \- Not started. UI will fetch data from the backend API.
 
 
-### **txpool-viz containerization**
+### **Containerization txpool-viz**
 * 🚧 **Dockerization** \- Not started. Will containerize the app.
 
 
-### **Deployment Support**
+## **[Deployment](#deploy)**
 
 * 🚧 **Support Kurtosis, Ansible, Kubernetes** \- Not started.
 
@@ -82,7 +69,7 @@ The aim is to identify behavioral **inconsistencies across clients by:
 - **Disabling mining** to keep the mempool in focus
 - **Polling clients** to inspect mempool contents
 
-### **Deployment**
+## **Deployment Support**
 **Containerization:**
 * Write Dockerfiles for the txpool-viz app
 
