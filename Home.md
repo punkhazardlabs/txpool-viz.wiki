@@ -40,11 +40,11 @@ A Kurtosis package will be used to automate the deployment of all required servi
 
 * ✅ **Cache Storage (Redis)** \- Implemented for efficient transaction data handling.
 
-* ⏳ **Persistent Storage (PostgreSQL)** \- Pending. Will enable long-term data storage and retrieval.
+* ⏳ **Expose REST API for Frontend** \- In Progress. Required for the UI to fetch and display transaction data.
 
-* ✅ **Expose REST API for Frontend** \- In Progress. Required for the UI to fetch and display transaction data.
+* 🚧 **Persistent Storage (PostgreSQL)** \- Pending. Will enable long-term data storage and retrieval.
 
-* ⏳ **Dockerization** \- Pending. Will containerize the backend service for easy deployment.
+* 🚧 **Dockerization** \- Pending. Will containerize the backend service for easy deployment.
 
 
 ### **Frontend (UI)**
@@ -55,51 +55,49 @@ A Kurtosis package will be used to automate the deployment of all required servi
 
 
 ### **txpool-viz containerization**
-* 🚧 **Dockerization** \- Not started. Will containerize the frontend for easy deployment.
+* 🚧 **Dockerization** \- Not started. Will containerize the app.
 
 
-### **Kurtosis Package**
+### **Deployment Support**
 
-* 🚧 **Pull Image Dependencies** \- Not started. Will include Redis and PostgreSQL setup.
-
-* 🚧 **Pull txpool-viz image, connect Services, provide Visualizer URL** \- Not started. Will set up the complete deployment pipeline.
+* 🚧 **Support Kurtosis, Ansible, Kubernetes** \- Not started.
 
 
 ## [**Analytical Capabilities Across Execution Clients**](#analytics)
 
 This tool will analyze transaction behavior across different Ethereum clients, focusing on the following key dimensions:
 
-- **Transaction Size** – Compare serialized size across clients  
-- **Transaction Type** – Distinguish between legacy, EIP-1559, and access list types  
-- **Gas Parameters** – Analyze gas limits, intrinsic gas, and fee configurations  
-- **Nonce Ordering** – Track how each client handles out-of-order or conflicting nonces  
+- **Transaction Size** – i.e Compare serialized size across clients  
+- **Transaction Type** – i.e Distinguish between legacy, EIP-1559, and access list types  
+- **Gas Parameters** – i.e Analyze gas limits, intrinsic gas, and fee configurations  
+- **Nonce Ordering** – i.e Track how each client handles out-of-order or conflicting nonces  
 - **Signature Validity** – Validate signatures against canonical standards (e.g., EIP-2 compliance)  
 - **Address Patterns** – Detect behavioral patterns based on sender/receiver addresses
 
 
-## **Next Steps**
+**Analytical Approach - Testing divergent validation logic**
 
-### **Backend Priorities**
+The aim is to identify behavioral **inconsistencies across clients by:
+- **Sending edge-case transactions**
+- **Disabling mining** to keep the mempool in focus
+- **Polling clients** to inspect mempool contents
 
-1. Complete **PostgreSQL integration** for persistent transaction storage.
+### **Deployment**
+**Containerization:**
+* Write Dockerfiles for the txpool-viz app
 
-2. Complete cache layer indexing and metadata set ups for quick cache retrieval
+**Kurtosis Integration:**
+* Create kurtosis.yaml defines service dependencies, ports, and startup commands.
+* Validate tool functionality in Kurtosis environments
 
-### **Frontend Priorities**
+**Ansible Role:**
+* Write an ansible role to configure the environment and launch services
+* Validate setup on VMs
 
-1. Design and develop the UI to visualize transaction data.
-
-2. Integrate the API to fetch live transaction updates.
-
-
-### **Kurtosis Deployment**
-1. Dockerize the txpool-viz package
-
-2. Write the **Kurtosis star file** to manage service orchestration.
-
-3. Define **configuration options** for users via YAML input.
-
-4. Test end-to-end deployment with all components.
+**Kubernetes Helm Charts:**
+* Create helm charts
+* Include manifests
+* Validate functionality on Kurbenetes clusters
 
 
 ## [Potential Uses](#potential-uses)
