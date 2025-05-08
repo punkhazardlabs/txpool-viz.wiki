@@ -23,11 +23,20 @@ Both components will be built and deployed as a single docker image and orchestr
 
 ### **Backend (Go Service)**
 
+## **Txpool Visualizer**
+
 * ✅ **Transaction Polling** \- Implemented and functional.
 
 * ✅ **Cache Storage (Redis)** \- Implemented for efficient transaction data handling.
 
-* ⏳ **Expose REST API for Frontend** \- In Progress. Required for the UI to fetch and display transaction data.
+* ✅ **Expose REST API for Frontend** \- In Progress. Required for the UI to fetch and display transaction data.
+
+## **FOCIL**
+
+* ✅ **Capture slot-by-slot inclusion list**  \- Done.
+* ⏳ **Compare captured IL's with mined blocks**
+
+## **General**
 
 * 🚧 **Persistent Storage (PostgreSQL)** \- Pending. Will enable long-term data storage and retrieval.
 
@@ -91,29 +100,16 @@ The aim is to identify behavioral **inconsistencies across clients by:
 
 **FOCIL Team Specs**
 
-Update: [FOCIL](https://meetfocil.eth.limo/) is currently at the local devnet stage. This tool will most likely set up the base logic needed to be able to analyze FOCIL features later 
+The main desired outcome is a slot-by-slot comparison of transactions in ILs and in the block
 
-1. **Tracks Pending Transactions**
+**Other possibilities**
 
-   * Shows **how long transactions have been pending** in the mempool.
-
-   * Displays transaction **priority fees** and other characteristics that influence inclusion.
-
-2. **Analyzes Client-Specific Inclusion Rules**
+**Analyzes Client-Specific Inclusion Rules**
 
    * Checks if transactions are included based on **rules set by the client**.
 
    * Verifies whether nodes **running specific clients** follow those rules when signing transactions into blocks.
 
-3. **Visualizes Inclusion Lists**
-
-   * Displays all transactions **per slot** that were supposed to be included.
-
-   * Captures transaction **characteristics** in the inclusion list.
-
-4. **Compares Expected vs. Actual Inclusion**
-
-   * Compare **what was in the inclusion list** vs. **what actually made it into the final payload**.
 
 
 ### **Possible Use Cases:**
