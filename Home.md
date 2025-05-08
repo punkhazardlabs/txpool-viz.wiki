@@ -33,6 +33,8 @@ Both components will be built and deployed as a single docker image and orchestr
 
 ## **FOCIL**
 
+This tool will also support visualization for [Fork-choice enforced inclusion lists](https://meetfocil.eth.limo/)
+
 * ✅ **Capture slot-by-slot inclusion list**  \- Done.
 * ⏳ **Compare captured IL's with mined blocks**
 
