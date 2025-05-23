@@ -127,6 +127,8 @@ The main desired outcome is a slot-by-slot comparison of transactions in ILs and
 
 **REFERENCES**
 
+[**ethereum-package - add txpool-viz**](https://github.com/ethpandaops/ethereum-package/pull/1040)
+
 [**Ethereum Improvement ProposalsEIP-7805: Fork-choice enforced Inclusion Lists (FOCIL)**](https://eips.ethereum.org/EIPS/eip-7805)**​**
 
 [**Beacon Chain FOCIL changes**](https://github.com/ethereum/consensus-specs/blob/e678deb772fe83edd1ea54cb6d2c1e4b1e45cec6/specs/_features/eip7805/beacon-chain.md)
