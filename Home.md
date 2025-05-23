@@ -42,7 +42,6 @@ This tool will also support visualization for [Fork-choice enforced inclusion li
 
 * 🚧 **Persistent Storage (PostgreSQL)** \- Pending. Will enable long-term data storage and retrieval.
 
-* 🚧 **Dockerization** \- Pending. Will containerize the backend service for easy deployment.
 
 
 ### **Frontend (UI)**
@@ -53,12 +52,14 @@ This tool will also support visualization for [Fork-choice enforced inclusion li
 
 
 ### **Containerization txpool-viz**
-* 🚧 **Dockerization** \- Not started. Will containerize the app.
 
+* ✅ **Dockerization** \- Containerize the service for orchestration.
 
 ## **[Deployment](#deploy)**
 
-* 🚧 **Support Kurtosis, Ansible, Kubernetes** \- Not started.
+* ✅ **Support Kurtosis \- Done** 
+* 🚧 **Ansible** \- Not started.
+* 🚧 **Kubernetes** \- Not started.
 
 
 ## [**Analytical Capabilities Across Execution Clients**](#analytics)
