@@ -36,7 +36,7 @@ Both components will be built and deployed as a single docker image and orchestr
 This tool will also support visualization for [Fork-choice enforced inclusion lists](https://meetfocil.eth.limo/)
 
 * ✅ **Capture slot-by-slot inclusion list**  \- Done.
-* ⏳ **Compare captured IL's with mined blocks**
+* ✅ **Compare captured IL's with mined blocks** \- Done.
 
 ## **General**
 
@@ -46,9 +46,11 @@ This tool will also support visualization for [Fork-choice enforced inclusion li
 
 ### **Frontend (UI)**
 
-* 🚧 **Build UI** \- Not started. Will provide visual representation of transaction data.
+* ✅ **Build UI** \- Not started. Will provide visual representation of transaction data. \- Done.
 
-* 🚧 **Integrate API** \- Not started. UI will fetch data from the backend API.
+* ✅ **Integrate API** \- Not started. UI will fetch data from the backend API. \- Done.
+
+* 🚧 **Refine UX/UI** \- Not Started. Create a proper visualization of the tools functionalities
 
 
 ### **Containerization txpool-viz**
